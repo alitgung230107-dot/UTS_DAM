@@ -1,0 +1,30 @@
+[
+    {
+        "Nama sumber": "Dataset Klimatologi Harian BMKG Stasiun Meteorologi Ngurah Rai Bali",
+        "URL": "https://dataonline.bmkg.go.id/",
+        "Tanggal akses": "2026-11-26T13:09:20.163988+00:00",
+        "Lisensi": "Data Terbuka BMKG (Wajib mencantumkan atribusi sumber BMKG)",
+        "Hash MD5": "82b9a8000fb00b7d7161bcfc0298abe2"
+    },
+    {
+        "Nama sumber": "Open-Meteo Historical Weather API (Bali)",
+        "URL": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.4095&longitude=115.1889&start_date=2024-01-01&end_date=2024-04-29&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max&timezone=Asia%2FMakassar",
+        "Tanggal akses": "2026-11-26T13:09:22.663239+00:00",
+        "Lisensi": "CC BY 4.0 (Open-Meteo.com)",
+        "Hash MD5": "c2a3ec5f5a93cb2ec8c1c50831f8e8a5"
+    },
+    {
+        "Nama sumber": "Wikipedia Indonesia robots.txt",
+        "URL": "https://id.wikipedia.org/robots.txt",
+        "Tanggal akses": "2026-11-26T13:09:24.741105+00:00",
+        "Lisensi": "Kebijakan Crawling Wikimedia Foundation",
+        "Hash MD5": "8dd94bf3d01cbb25e0af4e64c0485433"
+    },
+    {
+        "Nama sumber": "Halaman Statis Wikipedia - Provinsi Bali",
+        "URL": "https://id.wikipedia.org/wiki/Bali",
+        "Tanggal akses": "2026-11-26T13:09:26.941758+00:00",
+        "Lisensi": "CC BY-SA 4.0 (Wikipedia)",
+        "Hash MD5": "a82951188a0d11bcacb8627a4717c55e"
+    }
+]

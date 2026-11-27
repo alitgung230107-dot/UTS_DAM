@@ -1,0 +1,5 @@
+Nama sumber,URL,Tanggal akses,Lisensi,Hash MD5
+Dataset Klimatologi Harian BMKG Stasiun Meteorologi Ngurah Rai Bali,https://dataonline.bmkg.go.id/,2026-11-26T13:09:20.163988+00:00,Data Terbuka BMKG (Wajib mencantumkan atribusi sumber BMKG),82b9a8000fb00b7d7161bcfc0298abe2
+Open-Meteo Historical Weather API (Bali),https://archive-api.open-meteo.com/v1/archive?latitude=-8.4095&longitude=115.1889&start_date=2024-01-01&end_date=2024-04-29&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max&timezone=Asia%2FMakassar,2026-11-26T13:09:22.663239+00:00,CC BY 4.0 (Open-Meteo.com),c2a3ec5f5a93cb2ec8c1c50831f8e8a5
+Wikipedia Indonesia robots.txt,https://id.wikipedia.org/robots.txt,2026-11-26T13:09:24.741105+00:00,Kebijakan Crawling Wikimedia Foundation,8dd94bf3d01cbb25e0af4e64c0485433
+Halaman Statis Wikipedia - Provinsi Bali,https://id.wikipedia.org/wiki/Bali,2026-11-26T13:09:26.941758+00:00,CC BY-SA 4.0 (Wikipedia),a82951188a0d11bcacb8627a4717c55e

@@ -1,0 +1,20 @@
+{
+    "judul_dataset": "Integrasi Data Klimatologi BMKG Bali dan Open-Meteo Historical API (2024)",
+    "kunci_penggabungan": "tanggal",
+    "metode_join": "inner (validate='one_to_one')",
+    "jumlah_baris": 120,
+    "jumlah_kolom": 10,
+    "kolom": [
+        "tanggal",
+        "suhu_rata_c",
+        "kelembapan_rata",
+        "curah_hujan_mm",
+        "penyinaran_matahari_jam",
+        "kecepatan_angin_max_knot",
+        "suhu_api_c",
+        "curah_hujan_api_mm",
+        "angin_max_api_kmh",
+        "selisih_suhu_c"
+    ],
+    "waktu_pembuatan_utc": "2026-11-26T13:09:27.743575+00:00"
+}

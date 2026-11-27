@@ -1,0 +1,10 @@
+No,Aspek_Pemeriksaan,Status,Bukti_dan_Penjelasan
+1,1. Tujuan penggunaan data,Memenuhi,Data digunakan murni untuk keperluan akademik UTS Data Acquisition & Management terkait analisis iklim pariwisata Bali.
+2,2. Kejelasan sumber data,Memenuhi,"Seluruh sumber berasal dari portal resmi dan tepercaya: BMKG, Open-Meteo Historical API, dan Wikipedia Indonesia."
+3,3. Pemeriksaan lisensi & Terms of Service,Memenuhi,BMKG mengizinkan penggunaan data publik dengan atribusi; Open-Meteo berlisensi CC BY 4.0; Wikipedia berlisensi CC BY-SA 4.0.
+4,4. Identifikasi PII (Personally Identifiable Information),Memenuhi,"Tidak ditemukan kolom PII (tidak ada nama individu, NIK, nomor telepon, maupun alamat pribadi) karena data bersifat agregat meteorologi dan wilayah."
+5,5. Identifikasi Quasi-Identifier,Memenuhi,"Kolom kombinasi lokasi (stasiun/kabupaten) dan tanggal berpotensi menjadi quasi-identifier jika digabung dengan log perjalanan individu, namun di sini hanya dipakai pada level agregat wilayah."
+6,6. Minimalisasi data (Data Minimization),Memenuhi,"Hanya mengambil variabel relevan dengan topik (suhu, curah hujan, kelembapan, dan profil administratif kabupaten/kota Bali)."
+7,7. Keamanan penyimpanan & kredensial,Memenuhi,Berkas mentah disimpan terpisah di folder data/raw tanpa modifikasi; tidak ada API key rahasia yang ditulis keras di dalam notebook.
+8,8. Potensi bias & keterbatasan data,Memenuhi,Pengukuran satu stasiun cuaca (Ngurah Rai) mewakili pesisir selatan Bali dan dapat berbeda dengan mikroklimat wilayah pegunungan seperti Bedugul/Kintamani.
+9,9. Penggunaan & atribusi secara bertanggung jawab,Memenuhi,"Seluruh URL akses, timestamp UTC, lisensi, dan checksum MD5 dicatat lengkap dalam berkas provenance.csv dan provenance.json."
